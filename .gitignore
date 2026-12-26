@@ -1,0 +1,9 @@
+*.jar
+*.class
+*.onnx
+*.bin
+.gradle/
+build/
+.idea/
+*.iml
+.DS_Store
